@@ -1,16 +1,68 @@
-# React + Vite
+# Smile Social App 📸
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61dafb)
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)
 
-Currently, two official plugins are available:
+A real-time social photo sharing application built for the modern web. Users can capture smiles using their device's camera, receive an AI-simulated "Smile Score," and instantly share their moments to a live, global feed.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**[🌐 View Live Demo](#)** *(Add your Netlify link here)*
 
-## React Compiler
+## ✨ Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+-   **📸 Instant Capture:** Seamless integration with the browser's MediaDevices API for high-quality webcam access.
+-   **⚡ Real-Time Feed:** Powered by **Firebase Firestore**, new posts appear instantly on all connected devices without refreshing (WebSocket capabilities).
+-   **🤖 Smile Algorithm:** Custom logic to analyze and score captures (1-5 scale) with gamified rewards.
+-   **🛡️ Admin Moderation:** Hidden "Super User" mode allowing administrators to moderate content directly from the UI.
+-   **📱 Responsive Design:** Fully adaptive UI that works beautifully on Desktop, Tablet, and Mobile.
 
-## Expanding the ESLint configuration
+## 🛠️ Technology Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+-   **Frontend Framework:** React.js (v18) + Vite
+-   **Backend-as-a-Service:** Google Firebase (Firestore Database)
+-   **Styling:** Modern CSS3 (Variables, Flexbox, Grid)
+-   **Deployment:** Netlify / CI/CD Pipeline
+
+## 🚀 Getting Started Locally
+
+This project is open-source and easy to set up.
+
+### Prerequisites
+
+-   Node.js (v18 or higher)
+-   npm or yarn
+
+### Installation
+
+1.  **Clone the repository**
+    ```bash
+    git clone https://github.com/shahnil-lakhani/smile-app-.git
+    cd smile-app-
+    ```
+
+2.  **Install Dependencies**
+    ```bash
+    npm install
+    ```
+
+3.  **Configure Firebase**
+    *   Create a project at [Firebase Console](https://console.firebase.google.com).
+    *   Create a "Web App" and copy the config object.
+    *   Paste your keys into `src/firebase.js`.
+
+4.  **Run Development Server**
+    ```bash
+    npm run dev
+    ```
+    Visit `http://localhost:5173` to view the app.
+
+## 🔒 Admin Access
+
+To access moderation tools:
+1.  Click the header title **"Shahnil Lakhani"**.
+2.  Enter the administrator password.
+3.  Delete controls will appear on all user posts.
+
+---
+
+*Built with ❤️ by Shahnil Lakhani via UTD Software Engineering.*
